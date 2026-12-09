@@ -1,5 +1,3 @@
-Jenkinsfile-.txt
-100%
 pipeline {
     agent any
 
